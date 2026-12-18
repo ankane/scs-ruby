@@ -1,3 +1,7 @@
+## 0.6.2 (unreleased)
+
+- Updated SCS to 3.4.0
+
 ## 0.6.1 (2026-11-15)
 
 - Updated SCS to 3.3.2
